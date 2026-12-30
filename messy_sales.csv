@@ -1,0 +1,8 @@
+order_id,customer,amount,status
+101, thandi ,250,Paid
+102,SIPHO,400,paid
+102,SIPHO,400,paid
+103,Lerato,,Pending
+104,  anele,150,PENDING
+105,Naledi,abc,Paid
+106,Kabelo,320, paid

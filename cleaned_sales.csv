@@ -1,0 +1,5 @@
+order_id,customer,amount,status
+101,Thandi,250.0,Paid
+102,Sipho,400.0,Paid
+104,Anele,150.0,Pending
+106,Kabelo,320.0,Paid
